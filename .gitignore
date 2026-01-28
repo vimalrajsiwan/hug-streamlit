@@ -1,0 +1,64 @@
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# Virtual environment
+hugstreamlit/
+venv/
+.venv/
+env/
+ENV/
+
+# ------------------------
+# Streamlit
+# ------------------------
+.streamlit/secrets.toml
+
+# ------------------------
+# Environment variables
+# ------------------------
+.env
+.env.*
+*.env
+
+# ------------------------
+# Logs & temp files
+# ------------------------
+*.log
+*.tmp
+*.temp
+
+# ------------------------
+# OS / Editor files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# ------------------------
+# Jupyter / Data
+# ------------------------
+.ipynb_checkpoints/
+
+# Large data / models (optional)
+data/
+models/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# ------------------------
+# Hugging Face cache (important)
+# ------------------------
+.cache/
+.huggingface/
