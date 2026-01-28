@@ -1,0 +1,62 @@
+for this project -- python 3.10.0v
+1 STEP 1 Create Python virtual environment:
+py -m venv hugstreamlit
+
+2 STEP 2 — Create folder .vscode in your project
+
+Inside your project:
+
+your-project/
+   ├── hugstreamlit/
+   └── .vscode/
+         └── settings.json
+
+         {
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "terminal.integrated.profiles.windows": {
+    "Command Prompt": {
+      "path": "C:\\Windows\\System32\\cmd.exe",
+      "args": []
+    }
+  },
+  "python.defaultInterpreterPath": "${workspaceFolder}\\hugstreamlit\\Scripts\\python.exe",
+  "python.terminal.activateEnvironment": true
+}
+
+
+Restart VS code -- it will run project in Command Prompt not in PowerSell
+
+
+Optional
+ To Select bdefault 
+ Ctrl + Shift + P
+
+ Python => Select Interpreter =>  choose => hugstreamlit
+
+
+Once activated, you’ll see (hugstreamlit) appear before your command line prompt.
+
+1 Dependency to install
+
+pip install streamlit
+
+
+
+// Bellow is option for Jupyter notebooks
+2 We’ll also add Jupyter support so you can run notebooks with this environment:
+
+pip install ipykernel jupyterlab notebook
+
+python -m ipykernel install --user --name=hugstreamlit
+
+When you open Jupyter Notebook or Lab, make sure the kernel is set to llms_course_env.
+
+3  Command to check installed library versions
+
+pip freeze | findstr /i "streamlit"
+
+4 install by requirements.txt file
+  pip install -r requirements.txt
+
+5 To Run Streamlit App 
+  streamlit run app.py
